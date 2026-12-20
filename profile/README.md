@@ -17,7 +17,7 @@
         <a href="https://retrotools-apps.github.io/RetroSCP/">
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./assets/macscp-heading-dark.svg">
-            <img src="./assets/macscp-heading-light.svg" width="160" height="36" alt="MacSCP">
+            <img src="./assets/macscp-heading-light.svg" width="160" height="36" alt="RetroSCP">
           </picture>
         </a>
       </h3>
